@@ -1,0 +1,10 @@
+{
+ "rank": "Platinum",
+ "war_wins": 26,
+ "best_chain": 500,
+ "perks": [
+  {"perk": "Strength training", "nivel": "VI", "efeito": "+6% gym gains"},
+  {"perk": "Defense training", "nivel": "VII", "efeito": "+7% gym gains"},
+  {"perk": "Travel capacity", "nivel": "IV", "efeito": "+4 items"}
+ ]
+}
