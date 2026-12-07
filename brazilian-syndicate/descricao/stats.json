@@ -3,8 +3,31 @@
  "war_wins": 26,
  "best_chain": 500,
  "perks": [
-  {"perk": "Strength training", "nivel": "VI", "efeito": "+6% gym gains"},
-  {"perk": "Defense training", "nivel": "VII", "efeito": "+7% gym gains"},
-  {"perk": "Travel capacity", "nivel": "IV", "efeito": "+4 items"}
- ]
+  {
+   "perk": "Hospitalization",
+   "nivel": "VI",
+   "efeito": "Increases outgoing hospitalization time by 30%"
+  },
+  {
+   "perk": "Speed",
+   "nivel": "VIII",
+   "efeito": "Increases speed passively by 8%"
+  },
+  {
+   "perk": "Strength",
+   "nivel": "XII",
+   "efeito": "Increases strength passively by 12%"
+  },
+  {
+   "perk": "Maximum life",
+   "nivel": "I",
+   "efeito": "Increases maximum life by 1%"
+  },
+  {
+   "perk": "Defense",
+   "nivel": "X",
+   "efeito": "Increases defense passively by 10%"
+  }
+ ],
+ "modo": "war"
 }
