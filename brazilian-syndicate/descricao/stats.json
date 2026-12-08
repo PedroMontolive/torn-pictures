@@ -4,30 +4,25 @@
  "best_chain": 500,
  "perks": [
   {
-   "perk": "Hospitalization",
-   "nivel": "VI",
-   "efeito": "Increases outgoing hospitalization time by 30%"
+   "perk": "Side effects",
+   "nivel": "II",
+   "efeito": "Reduces the side effects of drugs and increases addiction mitigation by 6%"
   },
   {
-   "perk": "Speed",
+   "perk": "Overdosing",
+   "nivel": "V",
+   "efeito": "Reduces risk of overdose by 15%"
+  },
+  {
+   "perk": "Addiction",
+   "nivel": "XIII",
+   "efeito": "Reduces drug addiction gain by 26%"
+  },
+  {
+   "perk": "Travel capacity",
    "nivel": "VIII",
-   "efeito": "Increases speed passively by 8%"
-  },
-  {
-   "perk": "Strength",
-   "nivel": "XII",
-   "efeito": "Increases strength passively by 12%"
-  },
-  {
-   "perk": "Maximum life",
-   "nivel": "I",
-   "efeito": "Increases maximum life by 1%"
-  },
-  {
-   "perk": "Defense",
-   "nivel": "X",
-   "efeito": "Increases defense passively by 10%"
+   "efeito": "Increases maximum traveling capacity by 8"
   }
  ],
- "modo": "war"
+ "modo": "peace"
 }
