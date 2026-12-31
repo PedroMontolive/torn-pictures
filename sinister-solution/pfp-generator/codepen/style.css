@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Schoolbell&display=block');
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #100a09; color: #ece2d0; font: 16px/1.5 "Courier New", Courier, monospace; }
+main { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: center; }
+#preview { width: 300px; height: 412px; display: block; background: #000; box-shadow: 0 0 0 1px #3a2420, 0 18px 50px #000; }
+form { width: 320px; max-width: 100%; }
+h1 { margin: 0 0 24px; font-size: 26px; line-height: 1.2; color: #e2372f; }
+label { display: block; margin-bottom: 6px; }
+input { width: 100%; padding: 12px; font: 700 20px "Courier New", Courier, monospace; color: #17100f; background: #d9c9a2; border: 0; border-radius: 2px; }
+#message { min-height: 48px; margin: 8px 0 12px; font-size: 14px; color: #cdbda6; }
+#message.error { color: #ff8a80; }
+button { display: block; width: 100%; margin-bottom: 10px; padding: 12px; font: inherit; color: #ece2d0; background: transparent; border: 1px solid #7a4038; border-radius: 2px; cursor: pointer; }
+button.main { font-weight: 700; color: #fff; background: #a81c1c; border-color: #a81c1c; }
+button:hover:not(:disabled) { background: #c22a26; border-color: #c22a26; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid #ffb74d; outline-offset: 2px; }
