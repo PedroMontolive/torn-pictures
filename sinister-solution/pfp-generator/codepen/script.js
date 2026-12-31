@@ -1,10 +1,11 @@
 /* Sinister Solution - name-to-PFP generator (Kamasz GFX)
 
    CODEPEN SETTINGS
-   - Paste index.html, style.css and script.js into the HTML, CSS and JS panels. No preprocessor.
+   - Paste index.html, style.css and script.js into the files with the same names. No preprocessor.
+   - index.html must keep its <link> to style.css and <script> to script.js: the new CodePen editor does not add them.
    - The GIF encoder (gifenc) runs in the page, so there is no worker file to load.
    - External Scripts: none. External Stylesheets: none. (The fonts come from the @import in style.css, the GIF encoder from the import below.)
-   - Instead of pasting, the CSS and JS can be added in Settings by URL. Use one way or the other, never both:
+   - Instead of pasting the CSS and JS, index.html can point to these addresses. Use one way or the other, never both:
        https://cdn.jsdelivr.net/gh/PedroMontolive/torn-pictures@main/sinister-solution/pfp-generator/codepen/style.css
        https://cdn.jsdelivr.net/gh/PedroMontolive/torn-pictures@main/sinister-solution/pfp-generator/codepen/script.js
 */
